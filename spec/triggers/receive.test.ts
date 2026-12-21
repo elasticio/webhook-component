@@ -54,4 +54,20 @@ describe('Receive', () => {
       _url: 'http://example.com'
     });
   });
+
+  it('should emit msg without modifying body when msg.body is undefined', async () => {
+    const msg = {
+      id: 'testId',
+      query: 'someQuery'
+    };
+
+    const context = getContext();
+    await receive.call(context, msg);
+
+    assert.strictEqual(context.emit.mock.calls.length, 1);
+    assert.deepEqual(context.emit.mock.calls[0].arguments[1], {
+      id: 'testId',
+      query: 'someQuery'
+    });
+  });
 });
