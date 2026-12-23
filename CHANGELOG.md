@@ -1,4 +1,4 @@
-## 2.1.1 (December 22, 2026)
+## 2.1.1 (December 23, 2026)
 * Added support for `HMAC_TWO_BASE64` (Base64-encoded HMAC-SHA256, e.g. Shopify) and `HMAC_BASE64` (Base64-encoded HMAC-SHA512) credential types
 * Update Node.js engine to `24.x`
 * Migrate CI/CD from CircleCI to GitHub Actions
