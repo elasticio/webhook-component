@@ -16,28 +16,31 @@
   ],
   "scripts": {
     "lint": "eslint --ext .ts --quiet --fix",
-    "audit": "better-npm-audit audit --level high --production",
+    "audit": "npm audit --omit=dev --audit-level=high",
     "pretest": "eslint --ext .ts --quiet --fix && find src spec -name \"*.js\" -type f -delete && rm -f verifyCredentials.js",
     "test": "LOG_OUTPUT_MODE='short' node --import tsx --test ./spec/*/*test.ts",
     "posttest": "tsc"
   },
   "engines": {
-    "node": "22.x"
+    "node": "24.x"
   },
   "license": "Apache License 2.0",
   "dependencies": {
-    "elasticio-sailor-nodejs": "2.7.7"
+    "elasticio-sailor-nodejs": "2.7.9"
   },
   "devDependencies": {
     "@elastic.io/component-logger": "0.0.1",
-    "@types/node": "22.18.0",
-    "better-npm-audit": "3.7.3",
+    "@types/node": "24.19.5",
     "@typescript-eslint/eslint-plugin": "6.19.1",
     "@typescript-eslint/parser": "6.19.1",
     "eslint": "8.49.0",
     "eslint-config-airbnb-base": "15.0.0",
     "eslint-plugin-import": "2.28.1",
-    "tsx": "4.19.2",
-    "typescript": "5.7.3"
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "minimatch@3": "^3.1.5",
+    "brace-expansion@1": "^1.1.22"
   }
 }

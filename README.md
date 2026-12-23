@@ -1,13 +1,16 @@
 # Webhook Component
+[![Test](https://github.com/elasticio/webhook-component/actions/workflows/test.yml/badge.svg)](https://github.com/elasticio/webhook-component/actions/workflows/test.yml)
 ## Table of Contents
 
-* [Description](#description)
-* [Credentials](#credentials)
-* [Triggers](#triggers)
-   * [Receive](#receive)
-* [Actions](#actions)
-   * [Send data](#send-data)
-* [Known Limitations](#known-limitations)
+- [Webhook Component](#webhook-component)
+  - [Table of Contents](#table-of-contents)
+  - [Description](#description)
+  - [Credentials](#credentials)
+  - [Triggers](#triggers)
+    - [Receive](#receive)
+      - [Output Metadata](#output-metadata)
+      - [Webhook Response](#webhook-response)
+  - [Known Limitations](#known-limitations)
 
 ## Description
 The Webhook component receives data at the specified URL to initiate your workflow.
@@ -25,9 +28,9 @@ The Webhook component supports the following authorization methods:
 * **HMAC (sha256/sha512, hex) verification with shared secret** - Use this method to verify requests using a shared secret. This method includes the following fields:
   * **Header Name** - (string, optional, defaults to `x-eio-signature`)
   * **HMAC (sha256/sha512) verification shared secret** - (string, required)
-* **HMAC (sha256/sha512, Base64) verification with shared secret** - Same as above, but the signature is a Base64-encoded HMAC-SHA256 (e.g. Shopify webhooks; set **Header Name** to `x-shopify-hmac-sha256`). This method includes the following fields:
+* **HMAC (sha256/sha512, Base64) verification with shared secret** - Same as above, but the signature is a Base64-encoded HMAC-SHA256/HMAC-SHA512 (e.g. Shopify webhooks; set **Header Name** to `x-shopify-hmac-sha256`). This method includes the following fields:
   * **Header Name** - (string, optional, defaults to `x-eio-signature`)
-  * **HMAC (sha256, Base64) verification shared secret** - (string, required)
+  * **HMAC (sha256/sha512, Base64) verification shared secret** - (string, required)
 
 ## Triggers
 ### Receive

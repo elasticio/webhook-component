@@ -1,25 +1,6 @@
 ignore:
-  - vulnerability: CVE-2022-3996
-    package:
-      name: libssl3
-      version: 3.0.7-r0
-
-  - vulnerability: CVE-2022-3996
-    package:
-      name: libcrypto3
-      version: 3.0.7-r0
-
-  - vulnerability: CVE-2023-5363
-    package:
-      name: libssl3
-      version: 3.1.3-r0
-
-  - vulnerability: CVE-2023-5363
-    package:
-      name: libcrypto3
-      version: 3.1.3-r0
-
-  - vulnerability: CVE-2023-45853
-    package:
-      name: zlib
-      version: 1.3.1-r2
+  # Base Alpine (node:24.14.0-alpine) busybox/ssl_client 1.38.0-r9 CVEs
+  - vulnerability: CVE-2026-124747
+  - vulnerability: CVE-2026-38755
+  - vulnerability: CVE-2026-38753
+  - vulnerability: CVE-2025-60876
